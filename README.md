@@ -17,7 +17,7 @@ message ──▶ lexirank(query, items) ──▶ [ranked items] ──▶ your
 ## Install
 
 ```bash
-npm install lexirank
+npm install @zuperruslana/lexirank
 ```
 
 Node ≥ 18, ESM.
@@ -25,7 +25,7 @@ Node ≥ 18, ESM.
 ## 30-second example
 
 ```js
-import { selectRelevant } from 'lexirank';
+import { selectRelevant } from '@zuperruslana/lexirank';
 
 const services = [
   { id: 1, text: 'HydraFacial', category: 'Facials',
@@ -152,7 +152,7 @@ For prose queries, common words ("the", "what", "for") can pad scores. Filter
 them out, and optionally stop repeated words from stacking:
 
 ```js
-import { selectRelevant, DEFAULT_STOPWORDS } from 'lexirank';
+import { selectRelevant, DEFAULT_STOPWORDS } from '@zuperruslana/lexirank';
 
 selectRelevant('what do you have for the skin', items, {
   stopwords: DEFAULT_STOPWORDS,  // or your own array / Set

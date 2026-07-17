@@ -1,5 +1,5 @@
 {
-  "name": "lexirank",
+  "name": "@zuperruslana/lexirank",
   "version": "0.1.0",
   "description": "Keyword knowledge retrieval — rank text items by lexical overlap. Zero dependencies, no vector DB.",
   "type": "module",
@@ -38,6 +38,9 @@
     "node": ">=18"
   },
   "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/zuperRuslana/lexirank.git"
