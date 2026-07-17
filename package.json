@@ -1,0 +1,49 @@
+{
+  "name": "lexirank",
+  "version": "0.1.0",
+  "description": "Keyword knowledge retrieval — rank text items by lexical overlap. Zero dependencies, no vector DB.",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "example/",
+    "README.md",
+    "LICENSE"
+  ],
+  "author": "Ruslana",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node example/demo.js"
+  },
+  "keywords": [
+    "keyword",
+    "retrieval",
+    "search",
+    "ranking",
+    "knowledge-base",
+    "rag",
+    "no-embeddings",
+    "lexical",
+    "prompt"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zuperRuslana/lexirank.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zuperRuslana/lexirank/issues"
+  },
+  "homepage": "https://github.com/zuperRuslana/lexirank#readme"
+}
