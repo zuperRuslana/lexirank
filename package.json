@@ -1,5 +1,5 @@
 {
-  "name": "@zuperruslana/lexirank",
+  "name": "@zuperlana/lexirank",
   "version": "0.1.0",
   "description": "Keyword knowledge retrieval — rank text items by lexical overlap. Zero dependencies, no vector DB.",
   "type": "module",
